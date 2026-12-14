@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>UVANU</title>
+  <rect width="64" height="64" rx="16" fill="#fff3e2"/>
+  <path d="M15 16v20c0 9 6 14 17 14s17-5 17-14V16H39v20c0 4-2 6-7 6s-7-2-7-6V16H15z" fill="#f89820"/>
+</svg>

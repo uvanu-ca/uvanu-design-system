@@ -1,0 +1,11 @@
+MerriweatherVariable.woff2
+Version 2.100
+
+Copyright 2024 The Merriweather Project Authors (https://github.com/EbenSorkin/Merriweather4) with Reserved Font Name "Merriweather".
+
+The notice above is the copyright record embedded in the supplied font.
+The upstream OFL.txt retains the project's 2020 copyright notice.
+Keep both notices and the SIL Open Font License 1.1 with the font.
+
+Upstream license
+https://github.com/googlefonts/Merriweather4/blob/e586023aa0fe1dba9a7d4ec80fa8b9e546cb7ecf/OFL.txt

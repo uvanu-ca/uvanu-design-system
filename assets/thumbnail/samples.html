@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UVANU Brand Design System v1.0 · 썸네일 4종</title>
+  <style>
+    @font-face {
+      font-family: Pretendard;
+      src: url("../fonts/pretendard/Pretendard-Black.otf") format("opentype");
+      font-weight: 900;
+    }
+    @font-face {
+      font-family: Pretendard;
+      src: url("../fonts/pretendard/Pretendard-SemiBold.otf") format("opentype");
+      font-weight: 600;
+    }
+    body {
+      margin: 0;
+      display: grid;
+      gap: 32px;
+      justify-items: center;
+      background: #e5e9eb;
+      font-family: Pretendard, sans-serif;
+      font-synthesis: none;
+    }
+    article {
+      --width: 330px;
+      --right: 50px;
+      --accent: #3d6c4b;
+      --subtitle: #343434;
+      position: relative;
+      width: 1180px;
+      height: 590px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: #fff;
+      color: #242629;
+    }
+    .dark {
+      --accent: #f89820;
+      --subtitle: #d4d4d4;
+      color: #f7f7f7;
+      background: radial-gradient(ellipse 36% 76% at 83% 43%, #36393e, transparent 92%), #121315;
+    }
+    .logo {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      width: 118px;
+      height: 32px;
+    }
+    .copy {
+      margin-left: 72px;
+      width: min(750px, calc(100% - 72px - 24px - var(--width) - var(--right)));
+    }
+    h1 {
+      margin: 0;
+      font-size: 79px;
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: -2px;
+      white-space: nowrap;
+    }
+    .three h1 { font-size: 72px; }
+    strong { font-weight: inherit; color: var(--accent); }
+    p {
+      margin: 20px 0 0;
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.4;
+      letter-spacing: -.5px;
+      color: var(--subtitle);
+      white-space: nowrap;
+    }
+    .hero {
+      position: absolute;
+      right: var(--right);
+      width: var(--width);
+    }
+    .hero img {
+      display: block;
+      width: 100%;
+      object-fit: cover;
+      filter: drop-shadow(0 13px 13px rgb(40 32 18 / 10%));
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: auto 6% -1.5% 6%;
+      height: 10%;
+      border-radius: 50%;
+      background: rgb(56 43 20 / 17%);
+      filter: blur(12px);
+    }
+    #light-tuition { background: radial-gradient(ellipse 42% 85% at 91% 67%, #fff2df, transparent), white; }
+    #light-school { background: radial-gradient(ellipse 41% 76% at 88% 63%, #eaf2e6, transparent), white; }
+    #light-tuition .hero::before { transform: rotate(-6deg); bottom: 5%; }
+    #light-school .hero::before { transform: rotate(4deg); bottom: 2%; }
+    #dark-career { --width: 360px; }
+    #dark-career .hero::before { background: rgb(0 0 0 / 65%); }
+    /* 투명 영역이 넓은 두 PNG는 좌우의 빈 부분만 프레임 밖으로 보냅니다. */
+    #dark-career .hero img { aspect-ratio: 1.12; filter: drop-shadow(0 15px 16px #05060780); }
+    #dark-residency {
+      background: radial-gradient(ellipse 26% 57% at 89% 72%, #57351e9c, transparent),
+                  radial-gradient(ellipse 33% 72% at 76% 29%, #36393f, transparent),
+                  #121315;
+    }
+    #dark-residency .hero::before { display: none; }
+    #dark-residency .hero img { aspect-ratio: .96; filter: drop-shadow(0 18px 16px #05060780); }
+  </style>
+</head>
+<body>
+  <article id="light-tuition">
+    <img class="logo" src="wordmark-light.svg" alt="UVANU">
+    <div class="copy">
+      <h1>캐나다 <strong>유학 비용</strong><br>얼마나 들까요?</h1>
+      <p>학비와 생활비를 한눈에 비교해요</p>
+    </div>
+    <div class="hero"><img src="objects/tuition.png" alt="단풍잎이 새겨진 주황색 동전 지갑과 금화"></div>
+  </article>
+  <article id="light-school" class="three">
+    <img class="logo" src="wordmark-light.svg" alt="UVANU">
+    <div class="copy">
+      <h1>밴쿠버 어학연수<br>나에게 맞는 학교를<br>고르는 <strong>3가지 기준</strong></h1>
+    </div>
+    <div class="hero"><img src="objects/school.png" alt="책 위에 놓인 초록색 학사모"></div>
+  </article>
+  <article id="dark-career" class="dark">
+    <img class="logo" src="wordmark-dark.svg" alt="UVANU">
+    <div class="copy">
+      <h1>캐나다 취업<br><strong>성공 전략</strong></h1>
+      <p>이력서 작성부터 면접 준비까지</p>
+    </div>
+    <div class="hero"><img src="objects/career.png" alt="주황색 태그가 달린 검은 서류 가방"></div>
+  </article>
+  <article id="dark-residency" class="dark three">
+    <img class="logo" src="wordmark-dark.svg" alt="UVANU">
+    <div class="copy">
+      <h1>캐나다 <strong>영주권</strong><br>신청하기 전에<br>챙겨야 할 서류</h1>
+    </div>
+    <div class="hero"><img src="objects/residency.png" alt="주황빛이 비치는 금속 단풍잎"></div>
+  </article>
+</body>
+</html>
